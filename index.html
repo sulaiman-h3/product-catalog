@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+
+        <div class="header">
+            <div class="logo">
+                <h1>Product Catalog</h1>
+                <p>Practice project reference layout</p>
+            </div>
+
+           <div class="favorite-container">
+    <div class="circle"></div>
+
+    <p class="favorite">
+        Favorites
+        (<span id="favorite-count">0</span>)
+    </p>
+</div>
+        </div>
+
+        <div class="search-container">
+
+            <input
+                id="search-input"
+                type="text"
+                placeholder="Search products by name..."
+            >
+
+            <div class="select-wrapper">
+                <select id="category-select" class="category-select">
+                    <option value="all">All categories</option>
+                </select>
+
+                <span class="arrow">⌄</span>
+            </div>
+
+        </div>
+
+        <div class="container-card"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
